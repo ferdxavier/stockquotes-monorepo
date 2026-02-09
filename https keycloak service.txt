@@ -1,0 +1,7 @@
+https://keycloak-service-prod-459721387313.southamerica-east1.run.app/realms/stock/broker/google/endpoint
+
+google
+
+Sign in with Google
+
+459721387313-tt7ecbvfet4rtvtf91o400c4eovhnd1h.apps.googleusercontent.com
